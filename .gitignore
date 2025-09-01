@@ -1,0 +1,50 @@
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archives
+*.zip
+*.tar.gz
+
+# Ignore env files everywhere (real secrets)
+.env
+*.env
+**/.env
+.env.*
+bazaria-api/.env
+bazaria-api/.env.*
+
+# Keep any env *example* files anywhere
+!*.env.example
+!**/*.env.example
+
+# Backend (Laravel: bazaria-api)
+bazaria-api/vendor/
+bazaria-api/bootstrap/cache/
+bazaria-api/storage/framework/
+bazaria-api/storage/logs/
+bazaria-api/storage/*.key
+bazaria-api/public/storage
+
+# Frontend (Vue: bazaria-frontend)
+bazaria-frontend/node_modules/
+bazaria-frontend/dist/
+bazaria-frontend/.vite/
+
+# Misc
+composer.phar
+
+bazaria-frontend/certs/
+
+# env files
+.env
+.env.*
+!.env.example
